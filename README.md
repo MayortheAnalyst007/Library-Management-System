@@ -427,4 +427,4 @@ Database design (PK/FK, ERD) · CRUD · joins (inner, left, self) · aggregation
 
 ## 👤 Author
 
-**[Your Name]** · [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**[Mayowa Fasehun]** · [LinkedIn](www.linkedin.com/in/mayowafasehun) · [GitHub](github.com/MayortheAnalyst007)
